@@ -9,7 +9,7 @@
     "extension"
   ],
   "icon": "profile.png",
-  "version": "1.4.1",
+  "version": "1.4.2",
   "engines": {
     "vscode": "^1.46.0"
   },
@@ -24,18 +24,17 @@
     "kisstkondoros.vscode-gutter-preview",
     "SharzyL.cjk-word-handler",
     "holmescn.vscode-wordcount-cjk",
-    "OrangeX4.hsnips",
     "OrangeX4.better-markdown-latex-shortcuts",
     "OrangeX4.python-brackets",
     "OrangeX4.latex-sympy-calculator"
   ],
   "license": "MIT",
   "bugs": {
-    "url": "https://github.com/OrangeX4/Better-Markdown-Latex-Shortcuts/issues"
+    "url": "https://github.com/OrangeX4/markdown-notes-pack/issues"
   },
   "repository": {
     "type": "git",
-    "url": "https://github.com/OrangeX4/Better-Markdown-Latex-Shortcuts"
+    "url": "https://github.com/OrangeX4/markdown-notes-pack"
   },
   "homepage": "https://orangex4.cool"
 }
