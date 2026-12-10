@@ -1,0 +1,41 @@
+{
+  "name": "markdown-notes-pack",
+  "publisher": "OrangeX4",
+  "displayName": "Markdown Notes Pack",
+  "description": "Extensions Pack for note-taking in Markdown.",
+  "keywords": [
+    "vscode",
+    "markdown",
+    "extension"
+  ],
+  "icon": "profile.png",
+  "version": "1.4.1",
+  "engines": {
+    "vscode": "^1.46.0"
+  },
+  "categories": [
+    "Extension Packs"
+  ],
+  "extensionPack": [
+    "vscode-icons-team.vscode-icons",
+    "shd101wyy.markdown-preview-enhanced",
+    "yzhang.markdown-all-in-one",
+    "telesoho.vscode-markdown-paste-image",
+    "kisstkondoros.vscode-gutter-preview",
+    "SharzyL.cjk-word-handler",
+    "holmescn.vscode-wordcount-cjk",
+    "OrangeX4.hsnips",
+    "OrangeX4.better-markdown-latex-shortcuts",
+    "OrangeX4.python-brackets",
+    "OrangeX4.latex-sympy-calculator"
+  ],
+  "license": "MIT",
+  "bugs": {
+    "url": "https://github.com/OrangeX4/Better-Markdown-Latex-Shortcuts/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/OrangeX4/Better-Markdown-Latex-Shortcuts"
+  },
+  "homepage": "https://orangex4.cool"
+}
