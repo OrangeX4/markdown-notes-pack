@@ -11,7 +11,6 @@ The pack includes the follow extensions:
 * Image preview
 * CJK Word Handler
 * Word Count CJK
-* HyperSnips for Math
 * Better Markdown & Latex Shortcuts 
 * Python Brackets
 * Latex Sympy Calculator
